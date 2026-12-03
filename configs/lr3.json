@@ -1,0 +1,11 @@
+{
+  "depth": 20,
+  "generation_k": 3,
+  "k1": 1.2,
+  "b": 0.75,
+  "rrf_constant": 60,
+  "ce_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "ce_revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "cpu_threads": 2,
+  "tie_break_order": ["bm25", "rrf", "rrf_ce"]
+}

@@ -1,0 +1,6 @@
+vllm==0.33.0
+transformers==5.20.2
+sentence-transformers==5.7.0
+numpy==2.4.6
+openai==2.54.0
+mlflow==3.18.0
