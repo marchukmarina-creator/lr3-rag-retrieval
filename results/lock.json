@@ -1,0 +1,18 @@
+{
+  "commit": "5cdcbb6d5d9458fa1073f92987957578b2466820",
+  "config_sha256": "90d3b201be703de891a831634eab1b37925b92f5500e68f396005e6705a63f98",
+  "gen_config_sha256": "8a829e1f7e5fe25ec7955ccf78084a9df8f86ae51a6202f2db17f2f1a7f2e4e0",
+  "schema_sha256": "23201932c883b86d17308f99b6b65a9c31a0a1a6b31fc8662ec04dc98bda7a8b",
+  "manifest_sha256": "70954106d948484a9131fd1d72de7cbcaa688ab07e0792c49535f4f760a69100",
+  "dense_dev_sha256": "67c1157f4eb31af136ecd91c4e5768d884d33209ed25910acda0aea42c52e76a",
+  "versions": {
+    "numpy": "2.4.6",
+    "torch": "2.14.0",
+    "transformers": "5.20.2",
+    "sentence-transformers": "5.7.0",
+    "vllm": "0.33.0",
+    "openai": "2.54.0"
+  },
+  "lr2_archive_sha256": "b7b6a3ca7380823af2ac4e27cfacc970a839300d28a676306c43eb786adcea7d",
+  "lr2_results_sha256": "60c389f1398485cc5486fec95fe13b6b401b7071041f9385afe4588ddde226e4"
+}

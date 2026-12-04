@@ -1,0 +1,260 @@
+{
+  "split": "dev",
+  "n": 90,
+  "search": {
+    "dense": {
+      "hit@3": 0.85,
+      "recall@3": 0.8144444444444444,
+      "mrr@3": 0.7527777777777778,
+      "hit@20": 0.9666666666666667,
+      "recall@20": 0.9516666666666667,
+      "mrr@20": 0.7710984848484849
+    },
+    "bm25": {
+      "hit@3": 0.7833333333333333,
+      "recall@3": 0.7652777777777777,
+      "mrr@3": 0.7,
+      "hit@20": 0.9666666666666667,
+      "recall@20": 0.9450000000000001,
+      "mrr@20": 0.7261258948023653
+    },
+    "rrf": {
+      "hit@3": 0.8666666666666667,
+      "recall@3": 0.8269444444444445,
+      "mrr@3": 0.7472222222222222,
+      "hit@20": 0.9666666666666667,
+      "recall@20": 0.9566666666666667,
+      "mrr@20": 0.7668376068376068
+    },
+    "rrf_ce": {
+      "hit@3": 0.8666666666666667,
+      "recall@3": 0.8444444444444444,
+      "mrr@3": 0.7972222222222223,
+      "hit@20": 0.9666666666666667,
+      "recall@20": 0.9566666666666667,
+      "mrr@20": 0.8137653849418556
+    }
+  },
+  "answer": {
+    "strict": {
+      "dense": {
+        "n": 90,
+        "n_positive": 60,
+        "accuracy": 0.36666666666666664,
+        "class_recall": {
+          "SUPPORT": 0.3333333333333333,
+          "CONTRADICT": 0.3,
+          "NOINFO": 0.4666666666666667
+        },
+        "correct_links": 0.3,
+        "rationale_transmitted": 0.85,
+        "statuses": {
+          "ok": 41,
+          "parse_error": 49
+        }
+      },
+      "rrf": {
+        "n": 90,
+        "n_positive": 60,
+        "accuracy": 0.35555555555555557,
+        "class_recall": {
+          "SUPPORT": 0.4,
+          "CONTRADICT": 0.3,
+          "NOINFO": 0.36666666666666664
+        },
+        "correct_links": 0.3,
+        "rationale_transmitted": 0.8666666666666667,
+        "statuses": {
+          "ok": 38,
+          "parse_error": 52
+        }
+      },
+      "rrf_ce": {
+        "n": 90,
+        "n_positive": 60,
+        "accuracy": 0.3888888888888889,
+        "class_recall": {
+          "SUPPORT": 0.4,
+          "CONTRADICT": 0.3333333333333333,
+          "NOINFO": 0.43333333333333335
+        },
+        "correct_links": 0.3333333333333333,
+        "rationale_transmitted": 0.8666666666666667,
+        "statuses": {
+          "ok": 37,
+          "parse_error": 53
+        }
+      }
+    },
+    "normalized_doc_prefix": {
+      "dense": {
+        "n": 90,
+        "n_positive": 60,
+        "accuracy": 0.7111111111111111,
+        "class_recall": {
+          "SUPPORT": 0.8666666666666667,
+          "CONTRADICT": 0.8,
+          "NOINFO": 0.4666666666666667
+        },
+        "correct_links": 0.6,
+        "rationale_transmitted": 0.85,
+        "statuses": {
+          "ok": 90
+        }
+      },
+      "rrf": {
+        "n": 90,
+        "n_positive": 60,
+        "accuracy": 0.7,
+        "class_recall": {
+          "SUPPORT": 0.9666666666666667,
+          "CONTRADICT": 0.7666666666666667,
+          "NOINFO": 0.36666666666666664
+        },
+        "correct_links": 0.6333333333333333,
+        "rationale_transmitted": 0.8666666666666667,
+        "statuses": {
+          "ok": 90
+        }
+      },
+      "rrf_ce": {
+        "n": 90,
+        "n_positive": 60,
+        "accuracy": 0.7555555555555555,
+        "class_recall": {
+          "SUPPORT": 0.9,
+          "CONTRADICT": 0.9333333333333333,
+          "NOINFO": 0.43333333333333335
+        },
+        "correct_links": 0.65,
+        "rationale_transmitted": 0.8666666666666667,
+        "statuses": {
+          "ok": 90
+        }
+      }
+    }
+  },
+  "paired_vs_dense": {
+    "strict": {
+      "rrf": {
+        "n": 90,
+        "fixed": 8,
+        "spoiled": 9,
+        "both_correct": 24,
+        "both_wrong": 49
+      },
+      "rrf_ce": {
+        "n": 90,
+        "fixed": 8,
+        "spoiled": 6,
+        "both_correct": 27,
+        "both_wrong": 49
+      }
+    },
+    "normalized_doc_prefix": {
+      "rrf": {
+        "n": 90,
+        "fixed": 5,
+        "spoiled": 6,
+        "both_correct": 58,
+        "both_wrong": 21
+      },
+      "rrf_ce": {
+        "n": 90,
+        "fixed": 7,
+        "spoiled": 3,
+        "both_correct": 61,
+        "both_wrong": 19
+      }
+    }
+  },
+  "complementarity": {
+    "3": {
+      "both": {
+        "n": 44,
+        "rrf_hit@3": 44
+      },
+      "dense_only": {
+        "n": 7,
+        "rrf_hit@3": 4
+      },
+      "bm25_only": {
+        "n": 3,
+        "rrf_hit@3": 3
+      },
+      "neither": {
+        "n": 6,
+        "rrf_hit@3": 1
+      }
+    },
+    "20": {
+      "both": {
+        "n": 57,
+        "rrf_hit@3": 52
+      },
+      "dense_only": {
+        "n": 1,
+        "rrf_hit@3": 0
+      },
+      "bm25_only": {
+        "n": 1,
+        "rrf_hit@3": 0
+      },
+      "neither": {
+        "n": 1,
+        "rrf_hit@3": 0
+      }
+    }
+  },
+  "timing": {
+    "dense_encode": {
+      "n": 90,
+      "median_ms": 57.481257000063124,
+      "min_ms": 48.559492000094906,
+      "max_ms": 433.4551350000311
+    },
+    "dense_rank": {
+      "n": 90,
+      "median_ms": 2.4271270000326695,
+      "min_ms": 1.2188159998913761,
+      "max_ms": 10.421136999866576
+    },
+    "dense": {
+      "n": 90,
+      "median_ms": 59.856910500002414,
+      "min_ms": 50.59090200006722,
+      "max_ms": 435.9017500000846
+    },
+    "bm25": {
+      "n": 90,
+      "median_ms": 20.20748350003032,
+      "min_ms": 1.4453759999923932,
+      "max_ms": 60.420793000048434
+    },
+    "rrf": {
+      "n": 90,
+      "median_ms": 0.1635684999428122,
+      "min_ms": 0.11107399996035383,
+      "max_ms": 2.6502389998768194
+    },
+    "ce": {
+      "n": 90,
+      "median_ms": 3366.7945715000087,
+      "min_ms": 2449.3361279999135,
+      "max_ms": 4903.919036999923
+    },
+    "rrf_total": {
+      "n": 90,
+      "median_ms": 82.9914365001514,
+      "min_ms": 55.012992999991184,
+      "max_ms": 445.1522599999862
+    },
+    "rrf_ce_total": {
+      "n": 90,
+      "median_ms": 3461.872893999953,
+      "min_ms": 2527.914378999867,
+      "max_ms": 4981.15621199986
+    }
+  },
+  "ce_pairs": 1800
+}
